@@ -1,0 +1,6 @@
+print("AVL Tree is a self-balancing BST")
+print("Rotations:")
+print("LL Rotation")
+print("RR Rotation")
+print("LR Rotation")
+print("RL Rotation")
